@@ -121,4 +121,11 @@
          auto-brightness adjustment setting. -->
     <fraction name="config_autoBrightnessAdjustmentMaxGamma">150%</fraction>
 
+    <!-- Package name of the default Wellbeing app. Must be set so Digital
+         Wellbeing (com.google.android.apps.wellbeing) is allowed to register its
+         TYPE_BEDTIME automatic zen rule, otherwise enabling the Bedtime mode
+         schedule fails with "Only the 'Wellbeing' package can use
+         AutomaticZenRules with TYPE_BEDTIME". -->
+    <string name="config_systemWellbeing" translatable="false">com.google.android.apps.wellbeing</string>
+
 </resources>
